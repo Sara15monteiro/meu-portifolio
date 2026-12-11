@@ -6,168 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Portfólio | Sara Quezia</title>
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            background: #100d19;
-            color: #fff;
-        }
-
-        header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 25px 10%;
-            background: #171225;
-        }
-
-        .logo {
-            color: #c084fc;
-            font-size: 25px;
-            font-weight: bold;
-        }
-
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 20px;
-            transition: .3s;
-        }
-
-        nav a:hover {
-            color: #c084fc;
-        }
-
-        section {
-            padding: 80px 10%;
-        }
-
-        .inicio {
-            min-height: 85vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-        }
-
-        .inicio h2 {
-            color: #c084fc;
-            font-size: 20px;
-        }
-
-        .inicio h1 {
-            font-size: 55px;
-            margin: 15px 0;
-        }
-
-        .inicio h3 {
-            font-size: 27px;
-            color: #d8b4fe;
-        }
-
-        .inicio p {
-            max-width: 600px;
-            margin-top: 20px;
-            color: #c4c0d0;
-            line-height: 1.8;
-        }
-
-        .botao {
-            display: inline-block;
-            margin-top: 30px;
-            padding: 13px 25px;
-            background: #9333ea;
-            color: white;
-            text-decoration: none;
-            border-radius: 8px;
-            width: fit-content;
-            transition: .3s;
-        }
-
-        .botao:hover {
-            background: #c084fc;
-            transform: translateY(-3px);
-        }
-
-        .titulo {
-            font-size: 32px;
-            color: #c084fc;
-            margin-bottom: 25px;
-        }
-
-        .sobre p {
-            color: #c4c0d0;
-            line-height: 1.9;
-            max-width: 800px;
-        }
-
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
-
-        .card {
-            background: #1e1930;
-            padding: 25px;
-            border-radius: 12px;
-            border: 1px solid #49336a;
-            transition: .3s;
-        }
-
-        .card:hover {
-            transform: translateY(-7px);
-            border-color: #c084fc;
-        }
-
-        .card h3 {
-            color: #d8b4fe;
-            margin-bottom: 12px;
-        }
-
-        .card p {
-            color: #c4c0d0;
-            line-height: 1.6;
-        }
-
-        .contato p {
-            color: #c4c0d0;
-            margin-bottom: 12px;
-        }
-
-        footer {
-            background: #171225;
-            text-align: center;
-            padding: 25px;
-            color: #aaa;
-        }
-
-        @media (max-width: 600px) {
-            header {
-                flex-direction: column;
-                gap: 20px;
-            }
-
-            nav a {
-                margin: 0 6px;
-                font-size: 13px;
-            }
-
-            .inicio h1 {
-                font-size: 38px;
-            }
-
-            .inicio h3 {
-                font-size: 21px;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -177,113 +16,152 @@
 
         <nav>
             <a href="#inicio">Início</a>
-            <a href="#sobre">Sobre</a>
+            <a href="#sobre">Sobre mim</a>
             <a href="#habilidades">Habilidades</a>
             <a href="#projetos">Projetos</a>
+            <a href="#objetivo">Objetivo</a>
         </nav>
     </header>
 
-    <section class="inicio" id="inicio">
-        <h2>OLÁ, SEJA BEM-VINDO(A) AO MEU PORTFÓLIO!</h2>
+    <main>
 
-        <h1>Eu sou Sara Quezia.</h1>
+        <section class="inicio" id="inicio">
 
-        <h3>Estudante de TI | Futura Desenvolvedora</h3>
+            <div class="inicio-conteudo">
 
-        <p>
-            Tenho 14 anos, estudo Tecnologia da Informação
-            e sou apaixonada pelo universo da programação.
-            Meu objetivo é me tornar uma desenvolvedora
-            de sistemas e transformar ideias em soluções
-            através da tecnologia.
-        </p>
+                <p class="subtitulo">OLÁ! SEJA BEM-VINDO(A) AO MEU PORTFÓLIO</p>
 
-        <a href="#sobre" class="botao">Conheça minha história</a>
-    </section>
+                <h1>Eu sou <span>Sara Quezia.</span></h1>
 
-    <section class="sobre" id="sobre">
-        <h2 class="titulo">Sobre mim</h2>
+                <h2>Estudante de TI | Futura Desenvolvedora de Sistemas</h2>
 
-        <p>
-            Meu nome é Sara Quezia, tenho 14 anos e sou
-            estudante da área de Tecnologia da Informação (TI).
+                <p class="descricao">
+                    Tenho 14 anos, estudo Tecnologia da Informação
+                    e sou apaixonada pelo universo da programação.
+                    Estou construindo meu caminho para me tornar
+                    uma desenvolvedora de sistemas.
+                </p>
 
-            Estou construindo minha jornada no mundo da
-            programação, aprendendo sobre desenvolvimento
-            web e buscando novos conhecimentos todos os dias.
+                <a href="#sobre" class="botao">Conheça minha história</a>
 
-            Tenho interesse em criar sites, aplicações e
-            sistemas que possam facilitar a vida das pessoas.
-
-            Ainda estou no começo da minha trajetória,
-            mas tenho muita vontade de aprender, evoluir
-            e conquistar meu espaço na tecnologia.
-        </p>
-    </section>
-
-    <section id="habilidades">
-        <h2 class="titulo">O que estou aprendendo</h2>
-
-        <div class="cards">
-
-            <div class="card">
-                <h3>HTML</h3>
-                <p>Aprendendo a estruturar páginas e criar sites.</p>
             </div>
 
-            <div class="card">
-                <h3>CSS</h3>
-                <p>Aprendendo a estilizar páginas e criar layouts.</p>
+            <div class="imagem">
+                <div class="icone-code">
+                    &lt;/&gt;
+                </div>
             </div>
 
-            <div class="card">
-                <h3>Programação</h3>
-                <p>Desenvolvendo meu raciocínio lógico e aprendendo a programar.</p>
+        </section>
+
+        <section class="sobre" id="sobre">
+
+            <h2 class="titulo">Sobre mim</h2>
+
+            <p>
+                Meu nome é Sara Quezia, tenho 14 anos e sou
+                estudante da área de Tecnologia da Informação (TI).
+
+                Estou iniciando minha jornada no mundo da programação,
+                aprendendo sobre desenvolvimento web, lógica de
+                programação e tecnologia.
+
+                Gosto de descobrir coisas novas, desenvolver ideias
+                e aprender como os sistemas funcionam.
+
+                Meu maior objetivo é me tornar uma desenvolvedora
+                de sistemas e trabalhar criando soluções através
+                da tecnologia.
+            </p>
+
+        </section>
+
+        <section class="habilidades" id="habilidades">
+
+            <h2 class="titulo">Minhas habilidades</h2>
+
+            <p class="texto-secao">
+                Tecnologias e conhecimentos que estou desenvolvendo:
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>HTML</h3>
+                    <p>Estruturação de páginas e criação de sites.</p>
+                </div>
+
+                <div class="card">
+                    <h3>CSS</h3>
+                    <p>Estilização, cores e organização de layouts.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Programação</h3>
+                    <p>Lógica de programação e resolução de problemas.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Tecnologia</h3>
+                    <p>Aprendizado constante sobre o mundo da TI.</p>
+                </div>
+
             </div>
 
-            <div class="card">
-                <h3>Tecnologia</h3>
-                <p>Explorando ferramentas e conhecimentos da área de TI.</p>
+        </section>
+
+        <section class="projetos" id="projetos">
+
+            <h2 class="titulo">Meus projetos</h2>
+
+            <p class="texto-secao">
+                Alguns dos projetos que fazem parte da minha evolução:
+            </p>
+
+            <div class="cards">
+
+                <div class="card">
+                    <h3>Meu primeiro site</h3>
+                    <p>
+                        Projeto desenvolvido para praticar
+                        HTML e CSS.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <h3>Novos projetos</h3>
+                    <p>
+                        Novas ideias e experiências estão
+                        sendo desenvolvidas.
+                    </p>
+                </div>
+
             </div>
 
-        </div>
-    </section>
+        </section>
 
-    <section id="projetos">
-        <h2 class="titulo">Meus projetos</h2>
+        <section class="objetivo" id="objetivo">
 
-        <div class="cards">
+            <h2 class="titulo">Meu objetivo</h2>
 
-            <div class="card">
-                <h3>Meu primeiro site</h3>
-                <p>Projeto desenvolvido para praticar HTML e CSS.</p>
-            </div>
+            <p>
+                Quero crescer profissionalmente na área da tecnologia,
+                aprimorar minhas habilidades e me tornar uma
+                desenvolvedora de sistemas.
 
-            <div class="card">
-                <h3>Em desenvolvimento...</h3>
-                <p>Novos projetos e ideias estão sendo construídos!</p>
-            </div>
+                Acredito que cada aprendizado é um passo
+                a mais em direção ao meu futuro.
+            </p>
 
-        </div>
-    </section>
+            <h3>Meu futuro começa com uma linha de código!</h3>
 
-    <section class="contato" id="contato">
-        <h2 class="titulo">Meu objetivo</h2>
+        </section>
 
-        <p>
-            Quero continuar aprendendo, desenvolvendo
-            minhas habilidades e me tornar uma
-            desenvolvedora de sistemas.
-        </p>
-
-        <p>
-            Cada linha de código é mais um passo
-            em direção ao meu futuro!
-        </p>
-    </section>
+    </main>
 
     <footer>
-        <p>© 2026 Sara Quezia | Desenvolvendo meu futuro através da tecnologia.</p>
+        <p>© 2026 Sara Quezia | Todos os direitos reservados.</p>
+        <p>Feito com dedicação e muito código 💜</p>
     </footer>
 
 </body>
